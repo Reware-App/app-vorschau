@@ -1,5 +1,11 @@
 version:0
+string|action_book|VGVybWluIGFuZnJhZ2Vu
+string|action_cancel|QWJicmVjaGVu
+string|action_next|V2VpdGVy
+string|action_save|U3BlaWNoZXJu
 string|brand_ware|V0FSRQ==
+string|error_try_again|RGFzIGhhdCBuaWNodCBnZWtsYXBwdC4gQmlzdCBkdSBvbmxpbmU/IFZlcnN1Y2ggZXMgZ2xlaWNoIG5vY2htYWwu
+string|field_required|RGFzIGJyYXVjaGVuIHdpciBub2NoLg==
 string|needs_internet|RGFmw7xyIGJyYXVjaHN0IGR1IGVpbmUgSW50ZXJuZXR2ZXJiaW5kdW5nLg==
 string|offline_bar|T2ZmbGluZS4gRGVpbmUgw4RuZGVydW5nZW4gYmxlaWJlbiBhbSBIYW5keSBnZXNwZWljaGVydC4=
 string|source_example|QmVpc3BpZWw=

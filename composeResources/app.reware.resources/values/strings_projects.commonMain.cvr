@@ -10,13 +10,13 @@ string|done_title|RHUgbWFjaHN0IGRlbiBVbnRlcnNjaGllZC4=
 string|done_voice|SmVkZSBOYWh0IGVyesOkaGx0IGVpbmUgR2VzY2hpY2h0ZS4=
 string|guide_finish|RmVydGlnIGdlbsOkaHQ/IFdlaXRlcg==
 string|guide_help|TmljaHQgc2VsYnN0IG1hY2hlbj8=
+string|guide_material|RGVpbiBNYXRlcmlhbCBhdXMgZGVyIEdhcmRlcm9iZTogJTEkcw==
 string|guide_pattern|U2Nobml0dG11c3Rlcg==
 string|guide_show|RGVpbiBmZXJ0aWdlcyBTdMO8Y2s=
 string|guide_steps|QW5sZWl0dW5n
 string|guide_title|RGVpbmUgQW5sZWl0dW5nLg==
 string|meta_shared|JTEkcyDCtyBGb3RvIGdldGVpbHQ=
 string|name_cancel|RG9jaCBuaWNodA==
-string|name_failed|RGFzIGhhdCBuaWNodCBnZWtsYXBwdC4gUHLDvGZlIGRlaW4gSW50ZXJuZXQgdW5kIHZlcnN1Y2ggZXMgbm9jaCBlaW5tYWwu
 string|name_label|TmFtZSBpbiBkZXIgQ29tbXVuaXR5
 string|name_lead|QW5kZXJlIHNlaGVuIG51ciBkaWVzZW4gTmFtZW4uIERlaW4gVm9ybmFtZSB1bmQgZGVpbmUgRS1NYWlsIGJsZWliZW4gcHJpdmF0Lg==
 string|name_save|U3TDvGNrIHplaWdlbg==
@@ -40,7 +40,6 @@ string|projects_empty|SGllciBzdGVoZW4gZGVpbmUgUHJvamVrdGUsIHNvYmFsZCBkdSBlaW5lcy
 string|projects_open|T2ZmZW4=
 string|projects_title|RGVpbmUgUHJvamVrdGUu
 string|rename_action|JTEkcyB1bWJlbmVubmVu
-string|rename_cancel|QWJicmVjaGVu
 string|rename_name|TmFtZQ==
 string|rename_save|TmFtZSBzcGVpY2hlcm4=
 string|rename_title|V2llIGhlacOfdCBkZWluIFByb2pla3Q/
